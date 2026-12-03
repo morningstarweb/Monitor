@@ -36,7 +36,7 @@ dependencies {
     implementation(libs.androidx.security.crypto)
     implementation(libs.stream.webrtc.android)
     testImplementation(libs.junit)
-    testImplementation("org.json:json:20240303")
+    testImplementation("org.json:json:20260814")
     androidTestImplementation(libs.androidx.test.ext)
     androidTestImplementation(libs.androidx.espresso.core)
 }
