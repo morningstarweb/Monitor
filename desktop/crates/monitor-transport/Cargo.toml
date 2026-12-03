@@ -31,7 +31,7 @@ uuid.workspace = true
 chrono.workspace = true
 sysinfo.workspace = true
 futures-util = "0.3"
-tokio-tungstenite = { version = "0.29", features = ["native-tls"] }
+tokio-tungstenite = { version = "0.30", features = ["native-tls"] }
 webrtc = "0.21.1"
 async-trait = "0.1"
 base64 = "0.22.1"
